@@ -1,0 +1,27 @@
+ROULETTE QUIZ — KNOWLEDGE MEETS LUCK
+====================================
+
+CÁCH CHẠY
+- Cách nhanh nhất: mở file index.html bằng Chrome, Edge hoặc Firefox (bấm đúp vào file).
+- Nếu muốn chạy như một trang web (khuyên dùng khi chiếu lớp):
+    Mở cửa sổ lệnh trong thư mục này và chạy:  python -m http.server 8000
+    Rồi mở trình duyệt tới:  http://localhost:8000
+- Cần mạng Internet chỉ cho một thư viện nhỏ của Bash.tv; game vẫn chơi được khi không có nó.
+
+CÁC FILE
+- index.html        Trang chính của game
+- styles.css        Giao diện (màu sắc, bố cục, phông Times New Roman)
+- app.js            Toàn bộ luật chơi, vòng quay, bảng xếp hạng, HOST, soạn câu hỏi
+- docx-import.js    Đọc file Word (.docx), TXT, JSON, CSV để tự điền câu hỏi
+- tutorial.js       Phần TUTORIAL (chơi thử, thử Final Showdown, What if it's a tie?)
+- music.mp3         Nhạc nền
+- mau-cau-hoi.docx  File Word mẫu để soạn câu hỏi
+
+LƯU Ý
+- Câu hỏi và tiến trình ván chơi được lưu trong trình duyệt của máy đang chạy.
+  Mở game trên máy khác sẽ là bản trống: hãy dùng "Xuất JSON" trong Soạn câu hỏi
+  để mang câu hỏi sang máy khác rồi "Nhập file".
+- Thông số chính nằm ở đầu file app.js:
+    START_COINS = 100   (vốn mỗi đội)
+    STAKE_PCT   = 25    (% cược bắt buộc)
+    WRONG_FINE  = 5     (Coins phạt khi trả lời sai)
